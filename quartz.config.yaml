@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: melvin-liii.github.io/study-blog
+  baseUrl: melvin-liii.github.io/CKC102-notes
   ignorePatterns:
     - private
     - templates
