@@ -13,3 +13,4 @@ SAA 考架構取捨；ACE 考在 Google Cloud 上部署和維運。
 延伸閱讀：[[學習部落格會怎麼運作]]
 
 原文：〈雲端證照該考哪張？〉https://www.cxcxc.io/blog/which-cloud-certification/
+測試:等下刪掉
