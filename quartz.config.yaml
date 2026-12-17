@@ -51,8 +51,8 @@ plugins:
     options:
       defaultDateType: modified
       priority:
-        - frontmatter
         - git
+        - frontmatter
         - filesystem
     order: 10
   - source: "@quartz-community/syntax-highlighting"
@@ -186,6 +186,7 @@ plugins:
     layout:
       position: beforeBody
       priority: 20
+      condition: not-index
   - source: "@quartz-community/tag-list"
     enabled: false
     layout:
