@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;padding:16px;font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;background:#fff;color:#222}
+.top{font-family:Menlo,Consolas,monospace;font-size:22px;margin-bottom:14px}
+.top b{background:#c9dcf0;padding:0 3px}
+.wrap{display:flex;gap:18px;flex-wrap:wrap}
+.panel{border-left:8px solid #c9dcf0;background:#eef4fb;padding:10px 16px;min-width:300px}
+.reg{background:#f3efd9;border-left-color:#e8dfb4;margin:-10px -16px 10px -16px;padding:10px 16px}
+.reg .lab{font-size:12px;color:#777;margin-bottom:4px}
+.it{display:flex;gap:12px;font-size:16px;line-height:1.9}
+.it .c{font-family:Menlo,Consolas,monospace;font-weight:700;width:14px}
+.it .en{color:#666;font-size:13px}
+.sub{padding-left:26px}
+</style></head><body>
+<div class="top"><b>-</b>rw-r--r-- 1 root root 7 Apr 13 11:48 /etc/hostname　←第一個字元＝檔案種類</div>
+<div class="wrap">
+<div class="panel">
+<div class="reg"><div class="lab">正規檔案（Regular file）</div>
+<div class="it"><span class="c">-</span><span>純文字檔 <span class="en">Text file</span></span></div>
+<div class="it"><span class="c"></span><span>二進制檔 <span class="en">Binary file</span></span></div>
+<div class="it sub"><span>資料檔 <span class="en">Data file</span></span></div>
+<div class="it sub"><span>執行檔 <span class="en">Execute file</span></span></div>
+</div>
+<div class="it"><span class="c">d</span><span>目錄 <span class="en">Directory file</span></span></div>
+</div>
+<div class="panel">
+<div class="it"><span class="c">l</span><span>符號連結檔 <span class="en">Symbolic link file</span></span></div>
+<div class="it"><span class="c">b</span><span>區塊設備檔 <span class="en">Block device file（如 /dev/sda）</span></span></div>
+<div class="it"><span class="c">c</span><span>字符設備檔 <span class="en">Character device file</span></span></div>
+<div class="it"><span class="c">s</span><span>程序通訊檔 <span class="en">Socket file</span></span></div>
+<div class="it"><span class="c">p</span><span>先進先出檔 <span class="en">Pipe, FIFO file</span></span></div>
+</div>
+</div>
+</body></html>

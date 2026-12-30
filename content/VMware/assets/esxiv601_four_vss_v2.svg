@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="840" viewBox="0 0 680 420">
+<style>
+text{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;fill:#2C2C2A}
+.th{font-size:14px;font-weight:600}.ts{font-size:12px;fill:#5F5E5A}
+.c{text-anchor:middle;dominant-baseline:central}
+.nb{fill:#fff;stroke:#C9C7BE;stroke-width:1}.dn{fill:#fff;stroke:#B4B2A9;stroke-width:1;stroke-dasharray:4 3}
+.gy{fill:#F1EFE8;stroke:#B4B2A9;stroke-width:1}.co{fill:#FAECE7;stroke:#D85A30;stroke-width:1}
+.am{fill:#FAEEDA;stroke:#BA7517;stroke-width:1}.te{fill:#E1F5EE;stroke:#1D9E75;stroke-width:1}
+.ln{stroke:#5F5E5A;stroke-width:1}.dl{stroke:#5F5E5A;stroke-width:1;stroke-dasharray:3 3}
+</style>
+<rect width="680" height="420" fill="#ffffff"/>
+<rect class="nb" x="20" y="16" width="644" height="320" rx="14" style="fill:#FAFAF8"/>
+<text class="th" x="36" y="40">esxiv601（ESXi 主機）</text>
+<rect class="co" x="42" y="52" width="68" height="58" rx="6"/><text class="th c" x="76" y="74">網管</text><text class="ts c" x="76" y="94">服務</text>
+<rect class="dn" x="116" y="52" width="64" height="58" rx="6"/><text class="th c" x="148" y="74">VCSA</text><text class="ts c" x="148" y="94">VM ✕</text>
+<rect class="dn" x="206" y="52" width="98" height="58" rx="6"/><text class="th c" x="255" y="74">VM ×2</text><text class="ts c" x="255" y="94">✕</text>
+<rect class="dn" x="312" y="52" width="98" height="58" rx="6"/><text class="th c" x="361" y="74">VM ×2</text><text class="ts c" x="361" y="94">✕</text>
+<rect class="dn" x="436" y="52" width="92" height="58" rx="6"/><text class="th c" x="482" y="74">iSCSI 服務</text><text class="ts c" x="482" y="94">✕</text>
+<rect class="co" x="552" y="52" width="92" height="58" rx="6"/><text class="th c" x="598" y="74">vMotion</text><text class="ts c" x="598" y="94">服務 ✓</text>
+<line class="dl" x1="76" y1="110" x2="76" y2="158"/><line class="dl" x1="148" y1="110" x2="148" y2="158"/><line class="dl" x1="255" y1="110" x2="255" y2="158"/><line class="dl" x1="361" y1="110" x2="361" y2="158"/><line class="dl" x1="482" y1="110" x2="482" y2="158"/><line class="dl" x1="598" y1="110" x2="598" y2="158"/>
+<rect class="am" x="36" y="126" width="150" height="110" rx="8"/><text class="th" x="48" y="144">vSS0</text>
+<rect class="am" x="198" y="126" width="220" height="110" rx="8"/><text class="th" x="210" y="144">vSS1</text>
+<rect class="am" x="430" y="126" width="104" height="110" rx="8"/><text class="th" x="442" y="144">vSS2</text>
+<rect class="am" x="546" y="126" width="104" height="110" rx="8"/><text class="th" x="558" y="144">vSS3</text>
+<rect class="co" x="44" y="158" width="66" height="56" rx="6"/><text class="th c" x="77" y="177">vmk0</text><text class="ts c" x="77" y="197">.102.101</text>
+<rect class="nb" x="116" y="158" width="64" height="56" rx="6"/><text class="th c" x="148" y="177">VM</text><text class="ts c" x="148" y="197">Network</text>
+<rect class="nb" x="206" y="158" width="98" height="56" rx="6"/><text class="th c" x="255" y="177">production</text><text class="ts c" x="255" y="197">port group</text>
+<rect class="nb" x="312" y="158" width="98" height="56" rx="6"/><text class="th c" x="361" y="177">test</text><text class="ts c" x="361" y="197">port group</text>
+<rect class="co" x="440" y="158" width="84" height="56" rx="6"/><text class="th c" x="482" y="177">vmk1</text><text class="ts c" x="482" y="197">IP .51</text>
+<rect class="co" x="556" y="158" width="84" height="56" rx="6"/><text class="th c" x="598" y="177">vmk2</text><text class="ts c" x="598" y="197">IP .61</text>
+<line class="ln" x1="111" y1="236" x2="111" y2="262"/><line class="ln" x1="236" y1="236" x2="236" y2="262"/><line class="ln" x1="308" y1="236" x2="308" y2="262"/><line class="ln" x1="380" y1="236" x2="380" y2="262"/><line class="ln" x1="482" y1="236" x2="482" y2="262"/><line class="ln" x1="598" y1="236" x2="598" y2="262"/>
+<rect x="198" y="254" width="220" height="50" rx="10" fill="none" stroke="#5F5E5A" stroke-width="1" stroke-dasharray="5 4"/>
+<rect class="te" x="66" y="262" width="90" height="34" rx="6"/><text class="th c" x="111" y="279">vmnic0</text>
+<rect class="te" x="204" y="262" width="64" height="34" rx="6"/><text class="th c" x="236" y="279">vmnic1</text>
+<rect class="te" x="276" y="262" width="64" height="34" rx="6"/><text class="th c" x="308" y="279">vmnic2</text>
+<rect class="te" x="348" y="262" width="64" height="34" rx="6"/><text class="th c" x="380" y="279">vmnic3</text>
+<rect class="te" x="442" y="262" width="80" height="34" rx="6"/><text class="th c" x="482" y="279">vmnic4</text>
+<rect class="te" x="558" y="262" width="80" height="34" rx="6"/><text class="th c" x="598" y="279">vmnic5</text>
+<text class="ts c" x="308" y="322">NIC Teaming（3 張）</text>
+<line class="ln" x1="111" y1="296" x2="111" y2="366"/><line class="ln" x1="236" y1="304" x2="236" y2="366"/><line class="ln" x1="380" y1="304" x2="380" y2="366"/><line class="ln" x1="482" y1="296" x2="482" y2="366"/><line class="ln" x1="598" y1="296" x2="598" y2="366"/>
+<rect class="gy" x="20" y="366" width="644" height="38" rx="8"/><text class="th c" x="342" y="385">外部實體網路（實體交換機）</text>
+</svg>

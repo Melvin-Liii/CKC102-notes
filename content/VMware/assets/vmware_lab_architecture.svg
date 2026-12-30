@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1040" viewBox="0 0 680 520"><style>text{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
+svg{--t:#5F5E5A;display:block}
+.t{font-size:14px;fill:#2C2C2A}.th{font-size:14px;font-weight:500;fill:#2C2C2A}.ts{font-size:12px;fill:#5F5E5A}
+.box{fill:#fff;stroke:#B4B2A9}
+.arr{stroke:#5F5E5A;stroke-width:1.5;fill:none}
+.c-purple>rect,rect.c-purple{fill:#EEEDFE;stroke:#534AB7}.c-purple>.th{fill:#3C3489}.c-purple>.ts{fill:#534AB7}
+.c-teal>rect,rect.c-teal{fill:#E1F5EE;stroke:#0F6E56}.c-teal>.th{fill:#085041}.c-teal>.ts{fill:#0F6E56}
+.c-coral>rect,rect.c-coral{fill:#FAECE7;stroke:#993C1D}.c-coral>.th{fill:#712B13}.c-coral>.ts{fill:#993C1D}
+.c-gray>rect,rect.c-gray{fill:#F1EFE8;stroke:#5F5E5A}.c-gray>.th{fill:#444441}.c-gray>.ts{fill:#5F5E5A}
+</style><rect width="680" height="520" fill="#fff"/>
+<rect class="box" x="20" y="40" width="640" height="356" rx="16" stroke-width="0.5"/>
+<text class="th" x="340" y="60" text-anchor="middle" dominant-baseline="central">VMware Workstation Pro</text>
+<g class="c-coral"><rect x="36" y="84" width="136" height="246" rx="12" stroke-width="0.5"/><text class="th" x="104" y="104" text-anchor="middle" dominant-baseline="central">ad2016</text><text class="ts" x="104" y="122" text-anchor="middle" dominant-baseline="central">Win Server 2016</text><text class="ts" x="104" y="300" text-anchor="middle" dominant-baseline="central">.101.10</text></g>
+<rect class="box" x="48" y="140" width="112" height="50" rx="4" stroke-width="0.5"/><text class="t" x="104" y="157" text-anchor="middle" dominant-baseline="central">AD / DNS</text><text class="ts" x="104" y="175" text-anchor="middle" dominant-baseline="central">Ch1</text>
+<rect class="box" x="48" y="204" width="112" height="50" rx="4" stroke-width="0.5"/><text class="t" x="104" y="221" text-anchor="middle" dominant-baseline="central">iSCSI 儲存</text><text class="ts" x="104" y="239" text-anchor="middle" dominant-baseline="central">Ch5 共享</text>
+<rect x="188" y="84" width="304" height="246" rx="12" fill="none" stroke="#BA7517" stroke-width="1" stroke-dasharray="6 4"/>
+<text class="ts" x="340" y="100" text-anchor="middle" dominant-baseline="central">DRS / HA 叢集（Ch8、Ch9）</text>
+<g class="c-purple"><rect x="200" y="116" width="136" height="200" rx="10" stroke-width="0.5"/><text class="th" x="268" y="134" text-anchor="middle" dominant-baseline="central">ESXi01</text><text class="ts" x="268" y="152" text-anchor="middle" dominant-baseline="central">Ch2 · .101.101</text></g>
+<rect class="box" x="212" y="168" width="112" height="36" rx="4" stroke-width="0.5"/><text class="t" x="268" y="186" text-anchor="middle" dominant-baseline="central">VM_A</text>
+<rect class="box" x="212" y="266" width="112" height="36" rx="4" stroke-width="0.5"/><text class="ts" x="268" y="284" text-anchor="middle" dominant-baseline="central">vSwitch · Ch4</text>
+<g class="c-purple"><rect x="344" y="116" width="136" height="200" rx="10" stroke-width="0.5"/><text class="th" x="412" y="134" text-anchor="middle" dominant-baseline="central">ESXi02</text><text class="ts" x="412" y="152" text-anchor="middle" dominant-baseline="central">Ch2 · .101.102</text></g>
+<rect class="box" x="356" y="168" width="112" height="36" rx="4" stroke-width="0.5"/><text class="t" x="412" y="186" text-anchor="middle" dominant-baseline="central">VM_B</text>
+<rect class="box" x="356" y="214" width="112" height="36" rx="4" stroke-width="0.5"/><text class="t" x="412" y="232" text-anchor="middle" dominant-baseline="central">VM_C</text>
+<rect class="box" x="356" y="266" width="112" height="36" rx="4" stroke-width="0.5"/><text class="ts" x="412" y="284" text-anchor="middle" dominant-baseline="central">vSwitch · Ch4</text>
+<g class="c-teal"><rect x="508" y="84" width="136" height="246" rx="12" stroke-width="0.5"/><text class="th" x="576" y="104" text-anchor="middle" dominant-baseline="central">vCenter</text><text class="ts" x="576" y="122" text-anchor="middle" dominant-baseline="central">vCSA 6.5</text><text class="ts" x="576" y="300" text-anchor="middle" dominant-baseline="central">.101.250</text></g>
+<rect class="box" x="520" y="140" width="112" height="50" rx="4" stroke-width="0.5"/><text class="t" x="576" y="157" text-anchor="middle" dominant-baseline="central">集中管理</text><text class="ts" x="576" y="175" text-anchor="middle" dominant-baseline="central">Ch3</text>
+<rect class="box" x="520" y="204" width="112" height="50" rx="4" stroke-width="0.5"/><text class="t" x="576" y="221" text-anchor="middle" dominant-baseline="central">資源分配</text><text class="ts" x="576" y="239" text-anchor="middle" dominant-baseline="central">Ch7</text>
+<line x1="104" y1="330" x2="104" y2="346" stroke="#5F5E5A" stroke-width="1"/>
+<line x1="268" y1="316" x2="268" y2="346" stroke="#5F5E5A" stroke-width="1"/>
+<line x1="412" y1="316" x2="412" y2="346" stroke="#5F5E5A" stroke-width="1"/>
+<line x1="576" y1="330" x2="576" y2="346" stroke="#5F5E5A" stroke-width="1"/>
+<g class="c-gray"><rect x="36" y="346" width="608" height="34" rx="6" stroke-width="0.5"/><text class="ts" x="340" y="363" text-anchor="middle" dominant-baseline="central">VMnet11：管理、iSCSI、vMotion 網路（192.168.101.x）</text></g>
+<rect class="box" x="20" y="412" width="640" height="36" rx="8" stroke-width="0.5"/><text class="t" x="340" y="430" text-anchor="middle" dominant-baseline="central">Windows 11（主機 OS）</text>
+<g class="c-gray"><rect x="20" y="460" width="640" height="36" rx="8" stroke-width="0.5"/><text class="th" x="340" y="478" text-anchor="middle" dominant-baseline="central">實體主機硬體</text></g>
+</svg>

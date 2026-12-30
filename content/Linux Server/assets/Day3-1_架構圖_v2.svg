@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif">
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#185FA5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#2E8B78" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#C4643F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1000" height="680" fill="#FFFFFF"/>
+<rect x="30" y="30" width="940" height="200" rx="18" fill="#FCF6F3" stroke="#E07A5F" stroke-width="1.6" stroke-dasharray="8 6"/>
+<text x="56" y="64" font-size="20" font-weight="700" fill="#8A3B22">WAN · VMnet8 NAT</text>
+<text x="56" y="90" font-size="15" fill="#8A3B22">192.168.42.0/24</text>
+<rect x="60" y="110" width="190" height="90" rx="12" fill="#FBEDE7" stroke="#E07A5F" stroke-width="1.8"/>
+<text x="155" y="148" text-anchor="middle" font-size="19" font-weight="700" fill="#8A3B22">Windows</text>
+<text x="155" y="176" text-anchor="middle" font-size="15" fill="#333">192.168.42.1</text>
+<rect x="275" y="110" width="210" height="90" rx="12" fill="#FBEDE7" stroke="#E07A5F" stroke-width="1.8"/>
+<text x="380" y="143" text-anchor="middle" font-size="19" font-weight="700" fill="#8A3B22">VMware NAT</text>
+<text x="380" y="167" text-anchor="middle" font-size="15" fill="#333">192.168.42.2</text>
+<text x="380" y="189" text-anchor="middle" font-size="12" fill="#8A3B22">gateway・通往網際網路</text>
+<rect x="30" y="330" width="940" height="320" rx="18" fill="#F4F9F7" stroke="#4A9D8F" stroke-width="1.6" stroke-dasharray="8 6"/>
+<text x="56" y="364" font-size="20" font-weight="700" fill="#23584F">LAN · Host-only</text>
+<text x="56" y="390" font-size="15" fill="#23584F">192.168.100.0/24</text>
+<rect x="520" y="150" width="140" height="260" rx="12" fill="#EEEBFA" stroke="#5A4FB0" stroke-width="2"/>
+<text x="590" y="190" text-anchor="middle" font-size="18" font-weight="700" fill="#3C3489">pfSense</text>
+<text x="590" y="212" text-anchor="middle" font-size="12" fill="#5A4FB0">防火牆・內網大門</text>
+<g text-anchor="middle" font-size="14" fill="#333">
+<text x="590" y="256">WAN（em0）</text><text x="590" y="280">192.168.42.150</text>
+<text x="590" y="320">LAN（em1）</text><text x="590" y="344">192.168.100.254</text>
+</g>
+<rect x="675" y="150" width="140" height="260" rx="12" fill="#E8EEF8" stroke="#1F3355" stroke-width="2"/>
+<text x="745" y="190" text-anchor="middle" font-size="18" font-weight="700" fill="#1F3355">dns-server</text>
+<text x="745" y="212" text-anchor="middle" font-size="12" fill="#1F3355">Bind9・tibame.com</text>
+<g text-anchor="middle" font-size="14" fill="#333">
+<text x="745" y="256">ens33（對外）</text><text x="745" y="280">192.168.42.100</text>
+<text x="745" y="320">ens37（對內）</text><text x="745" y="344">192.168.100.21</text>
+</g>
+<rect x="830" y="150" width="140" height="260" rx="12" fill="#E6F1FB" stroke="#185FA5" stroke-width="2"/>
+<text x="900" y="190" text-anchor="middle" font-size="18" font-weight="700" fill="#0C447C">web-server0</text>
+<text x="900" y="212" text-anchor="middle" font-size="12" fill="#185FA5">反向代理＋負載平衡</text>
+<g text-anchor="middle" font-size="14" fill="#333">
+<text x="900" y="256">ens33（對外）</text><text x="900" y="280">192.168.42.200</text>
+<text x="900" y="320">ens37（對內）</text><text x="900" y="344">192.168.100.30</text>
+</g>
+<rect x="60" y="460" width="150" height="90" rx="12" fill="#EAF5F1" stroke="#4A9D8F" stroke-width="1.8"/>
+<text x="135" y="497" text-anchor="middle" font-size="18" font-weight="700" fill="#23584F">client1</text>
+<text x="135" y="525" text-anchor="middle" font-size="14" fill="#333">DHCP 自動</text>
+<rect x="228" y="460" width="150" height="90" rx="12" fill="#EAF5F1" stroke="#4A9D8F" stroke-width="1.8"/>
+<text x="303" y="497" text-anchor="middle" font-size="18" font-weight="700" fill="#23584F">client2</text>
+<text x="303" y="525" text-anchor="middle" font-size="14" fill="#333">.201（DHCP 固定）</text>
+<rect x="396" y="460" width="150" height="90" rx="12" fill="#EAF5F1" stroke="#4A9D8F" stroke-width="1.8"/>
+<text x="471" y="497" text-anchor="middle" font-size="18" font-weight="700" fill="#23584F">dhcp-server</text>
+<text x="471" y="525" text-anchor="middle" font-size="14" fill="#333">.11</text>
+<rect x="620" y="460" width="160" height="90" rx="12" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.8"/>
+<text x="700" y="497" text-anchor="middle" font-size="18" font-weight="700" fill="#0C447C">web-server1</text>
+<text x="700" y="525" text-anchor="middle" font-size="14" fill="#333">.31・nginx + php</text>
+<rect x="800" y="460" width="160" height="90" rx="12" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.8"/>
+<text x="880" y="497" text-anchor="middle" font-size="18" font-weight="700" fill="#0C447C">web-server2</text>
+<text x="880" y="525" text-anchor="middle" font-size="14" fill="#333">.32・nginx + php</text>
+<path d="M880 410 L880 456" fill="none" stroke="#185FA5" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M860 410 L860 432 L700 432 L700 456" fill="none" stroke="#185FA5" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M700 550 Q790 600 876 554" fill="none" stroke="#C4643F" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ac)"/>
+<text x="790" y="620" text-anchor="middle" font-size="13" font-weight="700" fill="#C4643F">rsync 每 10 分鐘同步網頁</text>
+<path d="M440 550 Q372 585 312 554" fill="none" stroke="#2E8B78" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#at)"/>
+<path d="M415 550 Q275 625 140 554" fill="none" stroke="#2E8B78" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#at)"/>
+<text x="290" y="632" text-anchor="middle" font-size="13" font-weight="700" fill="#2E8B78">DHCP 分配 IP／gateway／DNS</text>
+</svg>

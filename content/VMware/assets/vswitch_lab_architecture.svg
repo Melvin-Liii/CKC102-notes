@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1188" viewBox="0 0 680 594">
+<style>
+text{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;fill:#2C2C2A}
+.th{font-size:14px;font-weight:600}.t{font-size:14px}.ts{font-size:12px;fill:#5F5E5A}
+.c{text-anchor:middle;dominant-baseline:central}
+.nb{fill:#fff;stroke:#C9C7BE;stroke-width:1}.gy{fill:#F1EFE8;stroke:#B4B2A9;stroke-width:1}
+.pu{fill:#EEEDFE;stroke:#7F77DD;stroke-width:1}.am{fill:#FAEEDA;stroke:#BA7517;stroke-width:1}
+.te{fill:#E1F5EE;stroke:#1D9E75;stroke-width:1}.ar{stroke:#5F5E5A;stroke-width:1.5;fill:none}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5"/></marker></defs>
+<rect width="680" height="594" fill="#ffffff"/>
+<rect class="nb" x="30" y="16" width="620" height="558" rx="20" style="fill:#FAFAF8"/>
+<text class="th" x="50" y="40">Win11 實體電腦</text>
+<rect class="gy" x="45" y="56" width="590" height="428" rx="16"/>
+<text class="th" x="65" y="80">VMware Workstation Pro</text><text class="ts" x="245" y="80">模擬出來的機房</text>
+<rect class="nb" x="57" y="100" width="100" height="292" rx="10"/>
+<text class="th c" x="107" y="124">ad2016</text><text class="ts c" x="107" y="150">AD / DNS</text><text class="ts c" x="107" y="170">iSCSI 儲存</text><text class="ts c" x="107" y="372">.101.10</text>
+<rect class="pu" x="169" y="100" width="165" height="292" rx="10"/><text class="th c" x="251" y="122">ESXi01</text>
+<rect class="nb" x="179" y="140" width="145" height="44" rx="6"/><text class="t c" x="251" y="154">VM_A</text><text class="ts c" x="251" y="172">IP 綁在 vNIC</text>
+<rect class="am" x="179" y="196" width="145" height="130" rx="8"/><text class="th c" x="251" y="212">vSwitch0（vSS）</text>
+<rect class="nb" x="187" y="226" width="129" height="34" rx="6"/><text class="t c" x="251" y="243">VM port group</text>
+<rect class="nb" x="187" y="268" width="129" height="50" rx="6"/><text class="t c" x="251" y="284">vmk0 · .101.101</text><text class="ts c" x="251" y="303">管理·iSCSI·vMotion</text>
+<line x1="251" y1="326" x2="251" y2="338" stroke="#5F5E5A"/>
+<rect class="te" x="187" y="338" width="129" height="46" rx="6"/><text class="th c" x="251" y="353">vmnic0 · uplink</text><text class="ts c" x="251" y="371">實體網卡，不綁 IP</text>
+<rect class="pu" x="346" y="100" width="165" height="292" rx="10"/><text class="th c" x="428" y="122">ESXi02</text>
+<rect class="nb" x="356" y="140" width="68" height="44" rx="6"/><text class="t c" x="390" y="154">VM_B</text><text class="ts c" x="390" y="172">vNIC·IP</text>
+<rect class="nb" x="433" y="140" width="68" height="44" rx="6"/><text class="t c" x="467" y="154">VM_C</text><text class="ts c" x="467" y="172">vNIC·IP</text>
+<rect class="am" x="356" y="196" width="145" height="130" rx="8"/><text class="th c" x="428" y="212">vSwitch0（vSS）</text>
+<rect class="nb" x="364" y="226" width="129" height="34" rx="6"/><text class="t c" x="428" y="243">VM port group</text>
+<rect class="nb" x="364" y="268" width="129" height="50" rx="6"/><text class="t c" x="428" y="284">vmk0 · .101.102</text><text class="ts c" x="428" y="303">管理·iSCSI·vMotion</text>
+<line x1="428" y1="326" x2="428" y2="338" stroke="#5F5E5A"/>
+<rect class="te" x="364" y="338" width="129" height="46" rx="6"/><text class="th c" x="428" y="353">vmnic0 · uplink</text><text class="ts c" x="428" y="371">實體網卡，不綁 IP</text>
+<rect class="nb" x="523" y="100" width="100" height="292" rx="10"/>
+<text class="th c" x="573" y="124">vCenter</text><text class="ts c" x="573" y="150">vCSA 6.5</text><text class="ts c" x="573" y="170">管理兩台 ESXi</text><text class="ts c" x="573" y="372">.101.250</text>
+<line class="ar" x1="107" y1="392" x2="107" y2="418" marker-end="url(#a)"/><line class="ar" x1="251" y1="392" x2="251" y2="418" marker-end="url(#a)"/>
+<line class="ar" x1="428" y1="392" x2="428" y2="418" marker-end="url(#a)"/><line class="ar" x1="573" y1="392" x2="573" y2="418" marker-end="url(#a)"/>
+<rect class="te" x="57" y="422" width="566" height="46" rx="8"/>
+<text class="th c" x="340" y="437">VMnet11：管理、iSCSI、vMotion 共用網段</text><text class="ts c" x="340" y="455">192.168.101.x · 對 ESXi 來說 = 實體 switch</text>
+<line class="ar" x1="340" y1="512" x2="340" y2="472" marker-end="url(#a)"/>
+<rect class="te" x="150" y="512" width="380" height="44" rx="8"/>
+<text class="th c" x="340" y="527">Win11 的 VMnet11 虛擬網卡</text><text class="ts c" x="340" y="544">讓你用瀏覽器連進 vCenter / ESXi</text>
+</svg>

@@ -1,0 +1,56 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>
+:root{--fg:#2c2c2a;--mut:#5f5e5a;--box:#ffffff;--bd:#b4b2a9;--ga:#f1efe8;--gas:#888780;--am:#faeeda;--ams:#ba7517;--te:#e1f5ee;--tes:#1d9e75;--red:#e24b4a;--blue:#378add}
+body{margin:0;padding:8px;background:#faf9f5;font-family:system-ui,-apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+svg{display:block;width:100%;max-width:680px;margin:0 auto}
+svg text{fill:var(--fg);font-family:inherit}
+svg .s{font-size:12px;fill:var(--mut)}
+svg .h{font-size:14px;font-weight:500}
+svg .m{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+</style></head><body><svg viewBox="0 0 680 652" role="img" aria-label="Cisco CLI 模式切換圖">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="220" y="30" width="300" height="86" rx="8" fill="var(--ga)" stroke="var(--gas)" stroke-width="0.5"/>
+<text class="h" x="370" y="52" text-anchor="middle" dominant-baseline="central">Console 0 is now available</text>
+<text class="s" x="370" y="74" text-anchor="middle" dominant-baseline="central">按 Enter</text>
+<text class="s" x="370" y="96" text-anchor="middle" dominant-baseline="central">User Access Verification · Password:</text>
+<line x1="370" y1="116" x2="370" y2="154" stroke="var(--gas)" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="210" y="140" width="320" height="170" rx="16" fill="var(--am)" stroke="var(--ams)" stroke-width="0.5"/>
+<rect x="225" y="156" width="290" height="44" rx="6" fill="var(--box)" stroke="var(--bd)" stroke-width="0.5"/>
+<text class="m" x="370" y="178" text-anchor="middle" dominant-baseline="central">Router&gt; show version</text>
+<line x1="340" y1="200" x2="340" y2="234" stroke="var(--gas)" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="332" y="217" text-anchor="end" dominant-baseline="central">enable <tspan style="fill:var(--red)">（要密碼）</tspan></text>
+<line x1="400" y1="236" x2="400" y2="202" stroke="var(--gas)" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="408" y="217" dominant-baseline="central">disable</text>
+<rect x="225" y="236" width="290" height="56" rx="6" fill="var(--box)" stroke="var(--bd)" stroke-width="0.5"/>
+<text class="m" x="370" y="254" text-anchor="middle" dominant-baseline="central">Router# show running-config</text>
+<text class="m" x="398" y="274" text-anchor="middle" dominant-baseline="central">show startup-config</text>
+<text class="h" x="40" y="172" dominant-baseline="central">User EXEC mode</text>
+<text class="s" x="40" y="192" dominant-baseline="central">level 1：只能看基本資訊</text>
+<text class="h" x="40" y="258" dominant-baseline="central">Privileged EXEC mode</text>
+<text class="s" x="40" y="278" dominant-baseline="central">level 15：什麼都能看</text>
+<line x1="370" y1="292" x2="370" y2="358" stroke="var(--gas)" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="380" y="325" dominant-baseline="central">configure terminal</text>
+<rect x="210" y="340" width="320" height="272" rx="16" fill="var(--te)" stroke="var(--tes)" stroke-width="0.5"/>
+<rect x="225" y="360" width="290" height="96" rx="6" fill="var(--box)" stroke="var(--bd)" stroke-width="0.5"/>
+<text class="m" x="370" y="380" text-anchor="middle" dominant-baseline="central">Router(config)#</text>
+<text class="m" x="370" y="400" text-anchor="middle" dominant-baseline="central">hostname R1</text>
+<text class="m" x="370" y="420" text-anchor="middle" dominant-baseline="central" style="fill:var(--red)">enable secret ciscoccna123</text>
+<text class="m" x="370" y="440" text-anchor="middle" dominant-baseline="central">line console 0</text>
+<line x1="320" y1="456" x2="320" y2="518" stroke="var(--gas)" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="420" y1="520" x2="420" y2="458" stroke="var(--blue)" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="430" y="489" dominant-baseline="central">exit</text>
+<rect x="225" y="520" width="290" height="76" rx="6" fill="var(--box)" stroke="var(--bd)" stroke-width="0.5"/>
+<text class="m" x="370" y="540" text-anchor="middle" dominant-baseline="central">R1(config-line)#</text>
+<text class="m" x="370" y="560" text-anchor="middle" dominant-baseline="central">password ciscoconsole123</text>
+<text class="m" x="370" y="580" text-anchor="middle" dominant-baseline="central">login</text>
+<text class="h" x="40" y="376" dominant-baseline="central">Global config mode</text>
+<text class="s" x="40" y="396" dominant-baseline="central">第一層設定</text>
+<text class="s" x="40" y="414" dominant-baseline="central">可以 config，不可以 show</text>
+<text class="h" x="40" y="540" dominant-baseline="central">Config-line 子模式</text>
+<text class="s" x="40" y="560" dominant-baseline="central">第二層設定</text>
+<path d="M515 558 L552 558 L552 272 L519 272" fill="none" stroke="var(--red)" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="558" y="420" dominant-baseline="central">end</text>
+<text class="s" x="558" y="438" dominant-baseline="central">Ctrl+Z</text>
+<path d="M515 250 L600 250 L600 73 L524 73" fill="none" stroke="var(--blue)" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="606" y="150" dominant-baseline="central">exit</text>
+<text class="s" x="606" y="168" dominant-baseline="central">logout</text>
+</svg></body></html>

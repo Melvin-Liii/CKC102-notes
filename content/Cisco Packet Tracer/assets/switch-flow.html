@@ -1,0 +1,37 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>
+:root{--fg:#2c2c2a;--mut:#5f5e5a;--ga:#f1efe8;--gas:#888780;--co:#faece7;--cos:#d85a30;--cot:#712b13;--te:#e1f5ee;--tes:#1d9e75;--tet:#085041;--pu:#eeedfe;--pus:#534ab7;--put:#3c3489}
+body{margin:0;padding:8px;background:#faf9f5;font-family:system-ui,-apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+svg{display:block;width:100%;max-width:680px;margin:0 auto}
+svg text{fill:var(--fg);font-family:inherit}
+svg .s{font-size:12px;fill:var(--mut)}svg .h{font-size:14px;font-weight:500}
+svg .m{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;fill:var(--mut)}
+</style></head><body><svg viewBox="0 0 680 530" role="img" aria-label="交換器處理訊框流程圖">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="220" y="30" width="240" height="44" rx="8" fill="var(--ga)" stroke="var(--gas)" stroke-width="0.5"/>
+<text class="h" x="340" y="52" text-anchor="middle" dominant-baseline="central">收到訊框（從 port X 進來）</text>
+<line x1="340" y1="74" x2="340" y2="112" stroke="var(--gas)" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="200" y="114" width="280" height="56" rx="8" fill="var(--ga)" stroke="var(--gas)" stroke-width="0.5"/>
+<text class="h" x="340" y="132" text-anchor="middle" dominant-baseline="central">① 學習來源 MAC</text>
+<text class="s" x="340" y="152" text-anchor="middle" dominant-baseline="central">記下「來源 MAC 在 port X」，計時 300 秒</text>
+<line x1="340" y1="170" x2="340" y2="208" stroke="var(--gas)" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="220" y="210" width="240" height="56" rx="8" fill="var(--ga)" stroke="var(--gas)" stroke-width="0.5"/>
+<text class="h" x="340" y="228" text-anchor="middle" dominant-baseline="central">② 目的 MAC 是廣播？</text>
+<text class="s" x="340" y="248" text-anchor="middle" dominant-baseline="central">ffff.ffff.ffff</text>
+<path d="M220 238 L100 238 L100 438" fill="none" stroke="var(--cos)" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="160" y="226" text-anchor="middle" dominant-baseline="central">是：不查表</text>
+<line x1="340" y1="266" x2="340" y2="318" stroke="var(--gas)" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="352" y="292" dominant-baseline="central">否（單播）</text>
+<rect x="220" y="320" width="240" height="56" rx="8" fill="var(--ga)" stroke="var(--gas)" stroke-width="0.5"/>
+<text class="h" x="340" y="338" text-anchor="middle" dominant-baseline="central">③ MAC 表查得到？</text>
+<text class="s" x="340" y="358" text-anchor="middle" dominant-baseline="central">用目的 MAC 查表</text>
+<path d="M220 348 L180 348 L180 438" fill="none" stroke="var(--cos)" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="200" y="336" text-anchor="middle" dominant-baseline="central">查不到</text>
+<path d="M460 348 L510 348 L510 438" fill="none" stroke="var(--tes)" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="485" y="336" text-anchor="middle" dominant-baseline="central">查得到</text>
+<rect x="60" y="440" width="220" height="56" rx="8" fill="var(--co)" stroke="var(--cos)" stroke-width="0.5"/>
+<text class="h" x="170" y="458" text-anchor="middle" dominant-baseline="central" style="fill:var(--cot)">Flood</text>
+<text class="s" x="170" y="478" text-anchor="middle" dominant-baseline="central" style="fill:var(--cot)">送到 port X 以外所有 port</text>
+<rect x="400" y="440" width="220" height="56" rx="8" fill="var(--te)" stroke="var(--tes)" stroke-width="0.5"/>
+<text class="h" x="510" y="458" text-anchor="middle" dominant-baseline="central" style="fill:var(--tet)">精準轉送</text>
+<text class="s" x="510" y="478" text-anchor="middle" dominant-baseline="central" style="fill:var(--tet)">只送到表上那個 port</text>
+</svg></body></html>
