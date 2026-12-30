@@ -7,7 +7,7 @@ tags: [學習筆記, Cisco Packet Tracer]
 > [!tip]
 > **ACL（Access Control List）是一份比對名單**：在全域寫好規則，由上往下比對、第一條符合就照做、最後有隱藏的 deny any，再看拿去哪裡用，套在端口上就是擋或放封包，給 NAT 用就是挑出誰要轉址。
 
-講義範例共用的拓樸（P1-18～24）：
+講義範例共用的拓樸：
 
 1. [[Cisco Packet Tracer/assets/acl-topology.html|🔗 開啟互動圖：acl-topology]]
 
@@ -112,7 +112,7 @@ Router(config)#access-list 110 permit ip any any
 
 用名字取代編號，**有行號（序號）**：可以插入、刪除單一行。
 
-**Named Standard**（講義 P1-33）：只擋 172.16.4.13
+**Named Standard**：只擋 172.16.4.13
 
 ```
 Router>enable
@@ -125,7 +125,7 @@ Router(config)#interface e0
 Router(config-if)#ip access-group TROUBLEMAKER out         # 套用時寫名字
 ```
 
-**Named Extended**（講義 P1-34）：擋某網段的 Telnet
+**Named Extended**：擋某網段的 Telnet
 
 ```
 Router(config)#ip access-list extended BADGROUP
@@ -136,7 +136,7 @@ Router(config)#interface e0
 Router(config-if)#ip access-group BADGROUP out
 ```
 
-**插入、刪除單一行**（講義 P1-35）
+**插入、刪除單一行**
 
 ```
 Router(config)#ip access-list standard TROUBLEMAKER        # 進入既有的 ACL
@@ -147,7 +147,7 @@ Router(config-std-nacl)#no 20                              # 只刪掉序號 20 
 - 序號沒寫時自動從 10 開始、每次 +10，所以中間有空可以插
 - 較新的 IOS 也能用這招改編號式 ACL：`ip access-list standard 1` → `no 20`（PT 舊版可能不支援）
 
-**註解（remark）**（講義 P1-36）
+**註解（remark）**
 
 ```
 Router(config-ext-nacl)#remark Do not allow Jones subnet through          # 命名式
@@ -163,14 +163,14 @@ Router#show ip interface e0            # 這個端口套了什麼：Outgoing／I
 
 ## 補充（講義重點）
 
-**Wildcard 縮寫**（P1-14）
+**Wildcard 縮寫**
 
 | 寫法 | 等於 | 意思 |
 | --- | --- | --- |
 | `host 172.16.4.13` | 172.16.4.13 0.0.0.0 | 一台主機 |
 | `any` | 0.0.0.0 255.255.255.255 | 所有 IP |
 
-Wildcard 也能一次比對多個連續網段：`172.30.16.0 0.0.15.255` = 172.30.16.0～172.30.31.0（P1-15）。
+Wildcard 也能一次比對多個連續網段：`172.30.16.0 0.0.15.255` = 172.30.16.0～172.30.31.0。
 
 **設定要領**
 
@@ -181,11 +181,11 @@ Wildcard 也能一次比對多個連續網段：`172.30.16.0 0.0.15.255` = 172.3
 5. 先建 ACL 再套用到端口
 6. ACL 只過濾**經過** router 的封包，router **自己發出**的不管（所以在 router 上 ping 測不出 ACL 效果，要用 PC 測）
 
-**位置口訣**（P1-29）：**擴充型靠近來源、標準型靠近目的地。**
+**位置口訣**：**擴充型靠近來源、標準型靠近目的地。**
 
 ## ACL 的其他用途
 
-**限制誰能遠端登入（VTY）**（P1-42）：只讓 IT 部門（VLAN 14）Telnet 進來
+**限制誰能遠端登入（VTY）**：只讓 IT 部門（VLAN 14）Telnet 進來
 
 ```
 Router(config)#access-list 12 permit 10.1.14.64 0.0.0.31   # VLAN 14 網段
@@ -195,7 +195,7 @@ Router(config-line)#login
 Router(config-line)#access-class 12 in                     # VTY 用 access-class，不是 access-group
 ```
 
-**只允許 SSH、不允許 Telnet**（P1-43）
+**只允許 SSH、不允許 Telnet**
 
 ```
 Switch(config)#username xyz password abc123                 # 帳號密碼

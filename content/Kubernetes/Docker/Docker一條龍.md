@@ -5,7 +5,7 @@ tags: [學習筆記, Kubernetes, Docker]
 description: 用一家咖啡店從頭走到尾：借現成的 → 放自己的網頁 → 打包 → 交給別人 → 一次管多個。
 ---
 
-整理日期：2026-12-18 ｜ 範圍：容器講義 1-1～4-2、單元五 5-1～5-3 ｜ 一個例子從頭走到尾：借現成的 → 放自己的網頁 → 打包 → 交給別人 → 一次管多個
+整理日期：2026-12-18 ｜ 一個例子從頭走到尾：借現成的 → 放自己的網頁 → 打包 → 交給別人 → 一次管多個
 
 > [!tip] 怎麼讀這份
 > 不用背指令。先看第一章的「大地圖」知道有哪幾樣東西，再看第二章學會「怎麼讀懂任何一行指令」，之後每一章都是同一家咖啡店往前走一步。每一行指令都會拆成**格式**，看久了就會發現：**其實只有幾種句型一直重複。**
@@ -91,7 +91,7 @@ melvinliii / cafe-site : v1
 | `.` | **目前所在的資料夾**（看提示字元 ➜ 後面，或打 pwd）。build 最後的 . ＝材料在這裡；COPY . . ＝整個專案複製到 WORKDIR |
 | `$PWD` | 目前資料夾的**完整路徑**（/workspaces/docker-study-blog）。-v 左邊要完整路徑，就用它 |
 
-## 第三章｜借現成的：先讓咖啡店網站跑起來（對應 1-1、1-2）
+## 第三章｜借現成的：先讓咖啡店網站跑起來
 
 > [!note] 情境
 > 你要幫 Melvin Cafe 架網站。先不寫任何東西，直接借現成的網頁伺服器 nginx 跑跑看。
@@ -127,7 +127,7 @@ docker rmi nginx:alpine   # 刪 image（要先刪用它的容器）
 | rm vs rmi | rm 刪容器；rmi 刪 image；順序先 rm 再 rmi |
 | ps vs ps -a | 只列正在跑的／全部 |
 
-## 第四章｜放自己的網頁、出問題怎麼查（對應 2-1、2-2）
+## 第四章｜放自己的網頁、出問題怎麼查
 
 > [!note] 情境
 > 老闆要首頁寫「今日拿鐵 80 元」。網頁要放在**主機**上，用 -v 接進容器——因為容器刪掉，在裡面改的東西就沒了。
@@ -164,7 +164,7 @@ exit                          # 回到主機（# 變回 $），容器繼續跑
 | $ vs # | $＝主機（左邊檔案總管看得到的）；#＝容器裡面 |
 | -p vs -v | -p 接 port（門）；-v 接資料夾（窗） |
 
-## 第五章｜打包成自己的 image（對應 3-1、3-2、5-1）
+## 第五章｜打包成自己的 image
 
 > [!note] 情境
 > 要把網站交給分店。用 -v 的話，分店還得有你的 site 資料夾；所以要把網頁**直接放進 image**，變成一包自己的冷凍包。
@@ -215,7 +215,7 @@ docker build   -t cafe-site:v1    -f Dockerfile.cafe    .
 | -t vs --name | -t 幫 image 取名（build）；--name 幫容器取名（run） |
 | RUN vs CMD | 做菜時 vs 端上桌後 |
 
-## 第六章｜交給別人：推上 Docker Hub（對應 4-1）
+## 第六章｜交給別人：推上 Docker Hub
 
 > [!note] 情境
 > 分店的電腦上什麼都沒有。把 cafe-site 推上 Docker Hub，分店一行指令就能開。
@@ -247,7 +247,7 @@ docker run -d -p 8080:80 melvinliii/cafe-site:v1   # 本機沒有 → 自動從 
 | logout vs rmi | logout 影響能不能 push；rmi 影響本機有沒有 image |
 | pull vs push | 拿下來 vs 推上去 |
 
-## 第七章｜一次管多個：網站＋自動檢查（對應 4-2、5-3）
+## 第七章｜一次管多個：網站＋自動檢查
 
 > [!note] 情境
 > 老闆怕網站掛掉沒人發現，要一個「每 10 秒檢查一次」的小幫手。兩個容器一個一個 run 容易漏，改寫成一份 compose 檔。
@@ -298,13 +298,13 @@ docker compose   -f compose.cafe.yaml   up -d
 
 ## 第八章｜整條路回顧
 
-| 階段 | 做什麼 | 核心指令 | 講義 |
-| --- | --- | --- | --- |
-| 借現成的 | 拉 image、開容器、看網頁 | pull → run -d --name -p → ps → stop/start/rm | 1-1、1-2 |
-| 放自己的網頁 | 主機資料夾接進去、查問題 | run … -v → logs → exec -it … sh | 2-1、2-2 |
-| 打包 | 寫食譜、做自己的 image | Dockerfile → build -t -f . → run | 3-1、3-2、5-1 |
-| 交付 | 推上 Docker Hub 給別人 | login → tag → push → （對方）run | 4-1 |
-| 一次管多個 | 寫訂單、一行開收 | compose -f 檔 up -d／ps／logs／down | 4-2、5-3 |
+| 階段 | 做什麼 | 核心指令 |
+| --- | --- | --- |
+| 借現成的 | 拉 image、開容器、看網頁 | pull → run -d --name -p → ps → stop/start/rm |
+| 放自己的網頁 | 主機資料夾接進去、查問題 | run … -v → logs → exec -it … sh |
+| 打包 | 寫食譜、做自己的 image | Dockerfile → build -t -f . → run |
+| 交付 | 推上 Docker Hub 給別人 | login → tag → push → （對方）run |
+| 一次管多個 | 寫訂單、一行開收 | compose -f 檔 up -d／ps／logs／down |
 
 ## 第九章｜所有指令格式總表
 

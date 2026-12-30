@@ -9,7 +9,7 @@ tags: [學習筆記, Cisco Packet Tracer]
 **VPN（Virtual Private Network）**：在公有網路（Internet、MPLS）上，用**加密 tunnel** 連接兩個私有網路。
 
 > [!note]
-> **Tunnel**（P1-26）：把原本的封包加密包起來，再換上**外層地址**。外層的來源 IP、目的 IP ＝ tunnel 兩端端口的**公有 IP**。
+> **Tunnel**：把原本的封包加密包起來，再換上**外層地址**。外層的來源 IP、目的 IP ＝ tunnel 兩端端口的**公有 IP**。
 
 ## 2. VPN 分類
 
@@ -117,7 +117,7 @@ Router(config)#crypto ipsec transform-set aes_sha esp-aes 128 esp-sha-hmac
 
 - **PSK（Pre-shared keys）**：兩端事先設同一組密碼（lab 用這個：`authentication pre-share`）
 - **RSA signatures**：用 CA 憑證
-- **RSA encrypted nonces**：較少用，知道有這個選項就好（P1-48）
+- **RSA encrypted nonces**：較少用，知道有這個選項就好
 
 ## 總整理：四個角色
 
@@ -235,7 +235,7 @@ R1(config)#access-list 101 permit ip 10.1.1.0 0.0.0.255 10.1.2.0 0.0.0.255
 
 一組演算法的組合，例如「`esp-aes 128` 加密＋`esp-sha-hmac` 檢查碼」，兩端要一樣。
 
-### ③ SA 記錄什麼、多久到期（P1-51～52）
+### ③ SA 記錄什麼、多久到期
 
 - **SA database**：對方 IP、**SPI**、協定（ESP 或 AH）
 - **Security policy database**：加密演算法、驗證演算法、模式（Tunnel／Transport）、金鑰壽命
@@ -327,7 +327,7 @@ Router2：`interface serial 3/0`、`crypto map VPN_To_R1`、`ip route 10.1.1.0 2
 Router1(config)#access-list 102 permit ahp host 172.16.172.10 host 172.16.171.20
 Router1(config)#access-list 102 permit esp host 172.16.172.10 host 172.16.171.20
 Router1(config)#access-list 102 permit udp host 172.16.172.10 host 172.16.171.20 eq isakmp
-                                                        # 講義 P1-61：放行 R1 ↔ R2 之間的 AH、ESP、IKE
+                                                        # 放行 R1 ↔ R2 之間的 AH、ESP、IKE
 ```
 
 ## 14. 測試與檢查

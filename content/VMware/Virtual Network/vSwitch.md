@@ -144,7 +144,7 @@ ESXi 自己的服務（管理、iSCSI、vMotion）也走同一條路，只是起
 - **白色 = VM port group**：只是插座，沒有 IP。建立或編輯 VM 時，「網路介面卡」下拉選單選的就是 port group。
 - **青綠色 = vmnic0**：在 ESXi 的邊界上，是唯一的出口，沒有 IP。
 - **vmk0 ≠ vmnic0**：vmk0 在下游（有 IP、產生資料），vmnic0 在上游（沒有 IP、只負責送出去）。
-- 一般 Windows 的「實體網卡 + IP」是同一個東西；ESXi 把它拆成兩個：**IP 放在 vmk0，實體網卡變成 vmnic0 當出口**，中間用 vSwitch 連起來（講義 P4-5）。
+- 一般 Windows 的「實體網卡 + IP」是同一個東西；ESXi 把它拆成兩個：**IP 放在 vmk0，實體網卡變成 vmnic0 當出口**，中間用 vSwitch 連起來。
 - **在 vSphere Client 裡的位置**：ESXi01 → 設定 → 網路 → 虛擬交換器（看 vSwitch0 的結構）；VMkernel 介面卡（看 vmk0 和它的 IP）。
 
 |  | VMkernel port（vmk0） | vNIC | vmnic0 |
@@ -185,8 +185,8 @@ ESXi 自己的服務（管理、iSCSI、vMotion）也走同一條路，只是起
 | vSS1 | port group「production」＋ port group「test」 | vmnic1～3（NIC Teaming） | 給 VM 用，正式與測試環境分組套用不同設定 |
 | vSS2 | vmk1（IP .51） | vmnic4 | iSCSI 儲存 |
 | vSS3 | vmk2（IP .61） | vmnic5 | vMotion |
-- 每種重要服務各用一台 vSS 和各自的 vmnic，流量完全分開，但需要很多張實體網卡（這裡用到 6 張）。網卡不夠時，可以把多個 VMkernel port 放在同一台 vSS 上（P4-26 的混合型態）。
-- **production / test port group**：把 VM 分成正式與測試兩組，分別套用 VLAN、Traffic Shaping、NIC Teaming 主備網卡等設定（P4-13、P4-14、P4-29）。只建 port group 而沒有設不同 VLAN ID 時，兩組 VM 還是在同一個網路裡。
+- 每種重要服務各用一台 vSS 和各自的 vmnic，流量完全分開，但需要很多張實體網卡（這裡用到 6 張）。網卡不夠時，可以把多個 VMkernel port 放在同一台 vSS 上。
+- **production / test port group**：把 VM 分成正式與測試兩組，分別套用 VLAN、Traffic Shaping、NIC Teaming 主備網卡等設定。只建 port group 而沒有設不同 VLAN ID 時，兩組 VM 還是在同一個網路裡。
 - **vmk0 的 IP**：白板原本寫 .100 是筆誤，已確認應為 .101（ESXi 自己的 IP）。vmk0 綁的一定是 ESXi 自己的 IP，不會是 AD 的 IP（否則會 IP 衝突）。
 
 ---

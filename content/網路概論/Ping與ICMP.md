@@ -49,7 +49,7 @@ ICMP 沒有 Port，所以 **ping 得通但網頁打不開** → 可能是服務�
 | **3** | **連接埠**無法抵達 |
 
 > [!note] 講義用詞
-> 講義第 34 頁把 Type 3 Code 3 寫成「協定無法抵達」，以英文 port unreachable 為準，應為「**連接埠**無法抵達」。
+> 講義把 Type 3 Code 3 寫成「協定無法抵達」，以英文 port unreachable 為準，應為「**連接埠**無法抵達」。
 
 ## 五、Identifier 與 Sequence
 對方回覆時原封不動抄回來。Sequence 用途：算每個封包的 RTT、**發現遺失**（`icmp_seq` 跳號）、發現亂序或重複。Linux 會顯示 `icmp_seq`，Windows 要用 Wireshark 看。

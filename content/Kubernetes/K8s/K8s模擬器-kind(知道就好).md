@@ -4,7 +4,7 @@ date: 2026-12-30
 tags: [學習筆記, Kubernetes, K8s]
 ---
 
-kind = **K**ubernetes **IN** **D**ocker：用 Docker container 當 K8s 的節點，一台電腦就能快速架出多節點叢集（講義 Lab10）。
+kind = **K**ubernetes **IN** **D**ocker：用 Docker container 當 K8s 的節點，一台電腦就能快速架出多節點叢集。
 
 ## 安裝與建立叢集
 
@@ -19,7 +19,7 @@ kubectl get nodes                                             # 確認 3 個節�
 
 ## 老師省略的步驟：安裝 kubectl
 
-講義第 2、3 步，在下載後、解壓縮前執行。老師省略是因為 master 已經用 `runk8s-1.24.sh` 裝好 kubectl；換一台還沒有 kubectl 的主機才需要做。
+這兩步在下載後、解壓縮前執行。老師省略是因為 master 已經用 `runk8s-1.24.sh` 裝好 kubectl；換一台還沒有 kubectl 的主機才需要做。
 
 ```bash
 cat <<EOF > /etc/yum.repos.d/kubernetes.repo   # 建立 K8s 套件庫設定檔，下面到 EOF 為止的內容會寫進這個檔案

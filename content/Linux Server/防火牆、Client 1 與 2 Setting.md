@@ -192,11 +192,11 @@ network:
 
 ## 第五步：client2 用 DHCP 綁定固定 IP（.201）
 
-client2 的 netplan **維持 `dhcp4: true`**（講義第 29 頁），「指定 IP」是在 **DHCP Server（pfSense）上用 MAC 綁定**（講義第 31 頁）：client2 每次來要 IP，DHCP 認得它的 MAC，就固定發 192.168.100.201。這叫「保留分配」，好處是所有 IP 集中在 DHCP Server 管理。
+client2 的 netplan **維持 `dhcp4: true`**，「指定 IP」是在 **DHCP Server（pfSense）上用 MAC 綁定**：client2 每次來要 IP，DHCP 認得它的 MAC，就固定發 192.168.100.201。這叫「保留分配」，好處是所有 IP 集中在 DHCP Server 管理。
 
 ![[Linux Server/assets/dhcp_binding.svg]]
 
-講義第 29、31、33 頁的關係
+DHCP、netplan 與 MAC 綁定的關係
 
 Web GUI 步驟：
 
