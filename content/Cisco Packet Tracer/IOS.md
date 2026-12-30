@@ -44,7 +44,7 @@ tags: [學習筆記, Cisco Packet Tracer]
 | Router 路由協定 | `router ospf 1` | `(config-router)#` | 路由協定的設定 |
 
 > [!warning]
-> **規則**：EXEC（> 和 #）只能 show，不能 config；config 只能 config，不能 show。**例外：在設定模式裡指令前面加 `do`**，例如 `do show running-config`。
+> **規則**：EXEC（`>` 和 `#`）只能 show，不能 config；config 只能 config，不能 show。**例外：在設定模式裡指令前面加 `do`**，例如 `do show running-config`。
 
 **▸ 開機畫面**
 
